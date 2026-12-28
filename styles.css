@@ -164,6 +164,10 @@ details p { color: var(--muted); padding-bottom: 1.2rem; }
 }
 .contact-form label { display: flex; flex-direction: column; font-size: .88rem; font-weight: 600; gap: .35rem; }
 .contact-form .full { grid-column: 1 / -1; }
+.contact-form .hp { display: none; }
+.contact-form button:disabled { opacity: .6; cursor: default; }
+.form-status { font-size: .95rem; font-weight: 600; color: var(--green); }
+.form-status:empty { display: none; }
 .contact-form input, .contact-form select, .contact-form textarea {
   font: inherit; font-weight: 400; padding: .7rem .85rem; border: 1px solid var(--line);
   border-radius: 10px; background: var(--cream);
