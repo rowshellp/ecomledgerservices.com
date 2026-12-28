@@ -88,13 +88,6 @@ h3 { font-size: 1.2rem; margin-bottom: .5rem; }
 .bars div.hi { background: var(--gold); }
 .card-foot { font-size: .72rem; color: var(--muted); margin-top: .8rem; text-align: right; }
 
-/* Platforms */
-.platforms { border-bottom: 1px solid var(--line); padding: 1.8rem 0; }
-.platforms .container { display: flex; align-items: center; gap: 2rem; flex-wrap: wrap; justify-content: center; }
-.platforms p { color: var(--muted); font-size: .9rem; }
-.platforms ul { list-style: none; display: flex; gap: 2rem; flex-wrap: wrap; justify-content: center; }
-.platforms li { font-weight: 600; color: #8a958f; letter-spacing: .02em; }
-
 /* Sections */
 .section { padding: 6rem 0; }
 .section-alt { background: var(--cream); }
